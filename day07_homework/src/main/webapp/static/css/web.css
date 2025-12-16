@@ -1,0 +1,21 @@
+table, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+table {
+    margin: 0 auto;
+    width: 700px;
+    text-align: center;
+}
+.add{
+   margin-left: 150px;
+    text-decoration: none;
+}
+
+h3 {
+    font-size: 26px;
+    text-align: center;
+    height: 100px;
+    line-height: 100px;
+}
